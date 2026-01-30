@@ -47,7 +47,7 @@ public class Mask_Logic : MonoBehaviour
             _spriteRenderer.sprite = idleMask.maskSprite;
         }
 
-        Debug.Log("Game Started! Sanity is free: " + currentSanity);
+      
     }
 
     void Update()
