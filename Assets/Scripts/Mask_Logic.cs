@@ -10,6 +10,7 @@ public class Mask_Logic : MonoBehaviour
     [SerializeField] private int baseAttack = 20;
     [SerializeField] private float baseSpeed = 5.0f;
     [SerializeField] private int baseSanity = 50;
+    [SerializeField] private int damage = 10;
 
     [Header("Mask Inventory")]
     public MaskData idleMask;  // KEY 1 
@@ -60,6 +61,8 @@ public class Mask_Logic : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Alpha3)) EquipMask(joyMask);
         // KEY 4: FEAR
         if (Input.GetKeyDown(KeyCode.Alpha4)) EquipMask(fearMask);
+
+        if (Input.GetKeyDown(KeyCode.I)) TakeDamage();
     }
 
     void EquipMask(MaskData mask)
@@ -99,5 +102,16 @@ public class Mask_Logic : MonoBehaviour
 
         // Updated Debug Log
         Debug.Log($"Stats: HP {currentHealth} | SPD {currentSpeed} | ATK {currentAttack} | Sanity {currentSanity}");
+    }
+    public void TakeDamage()
+    {
+      currentHealth-= damage;
+        if (currentHealth < 0)
+        {
+            Debug.Log("U have died");
+            currentHealth = 0;
+        }
+        Debug.Log($"You have dealt {damage} u have {currentHealth} remaining");
+       
     }
 }
