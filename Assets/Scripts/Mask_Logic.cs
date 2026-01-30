@@ -43,13 +43,17 @@ public class Mask_Logic : MonoBehaviour
     void EquipMask(MaskData mask)
     {
         CalculateStats(mask);
+        if (mask != null && mask.maskSprite != null)
+        {
+            Sprite.sprite = mask.maskSprite;
+        }
     }
 
     void CalculateStats(MaskData newMask)
     {
-        int hpBoost = newMask.healthBonus;
-        int attBoost = newMask.attackDamageBonus;
-        float spdBoost = newMask.speedBonus;
+        int hpBoost = (newMask != null) ? newMask.healthBonus:0;
+        int attBoost = (newMask != null) ? newMask.attackDamageBonus : 0;
+        float spdBoost = (newMask != null) ? newMask.speedBonus : 0;
 
         currentattack = baseattack + attBoost;
         currenthealth = basehealth + hpBoost;

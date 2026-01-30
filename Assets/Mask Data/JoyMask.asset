@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: JoyMask
   m_EditorClassIdentifier: Assembly-CSharp::MaskData
   maskSprite: {fileID: 0}
-  healthBonus: 0
-  speedBonus: 0
-  attackDamageBonus: 0
+  healthBonus: 5
+  speedBonus: 5
+  attackDamageBonus: 5

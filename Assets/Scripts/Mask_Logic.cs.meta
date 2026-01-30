@@ -1,2 +1,14 @@
 fileFormatVersion: 2
 guid: be792d44c0660d74788f4d4e1febd238
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Sprite: {instanceID: 0}
+  - angerMask: {fileID: 11400000, guid: 5f4e41eb665700941aaf0960d1966257, type: 2}
+  - joyMask: {fileID: 11400000, guid: 9475092c07c7b584b98bfd743107dcdb, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
