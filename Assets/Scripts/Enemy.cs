@@ -3,92 +3,111 @@ using UnityEngine;
 public class Enemy : MonoBehaviour
 {
     [Header("Stats")]
-    public int maxHealth = 50;
-    public int damageToPlayer = 10;
+    [SerializeField] private int maxHealth = 100;
+    [SerializeField] private int damageToPlayer = 10;
     private int currentHealth;
 
-    [Header("AI Settings")]
-    public Transform player;        // Drag your player here
-    public float chaseSpeed = 2.0f; // How fast it runs
-    public float chaseRange = 5.0f; // How far it can see you
+    [Header("Movement (AI)")]
+    [SerializeField] private float speed = 3f;
+    [SerializeField] private float chaseRange = 5f;
+    private Transform player;
 
-    [Header("Components")]
-    private SpriteRenderer _renderer;
+    [Header("Visual Feedback")]
+    private SpriteRenderer spriteRenderer;
+    private Color originalColor;
+
+    // --- NEW VARIABLES FOR PHYSICS ---
+    private Rigidbody2D rb;
+    private bool isStunned = false;
 
     void Start()
     {
         currentHealth = maxHealth;
-        _renderer = GetComponent<SpriteRenderer>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        if (spriteRenderer != null) originalColor = spriteRenderer.color;
 
-        // AUTOMATION: If you forgot to drag the player, find them by Tag
-        if (player == null)
-        {
-            GameObject p = GameObject.FindGameObjectWithTag("Player");
-            if (p != null) player = p.transform;
-        }
+        // Get Rigidbody (Required for knockback)
+        rb = GetComponent<Rigidbody2D>();
+
+        GameObject p = GameObject.FindGameObjectWithTag("Player");
+        if (p != null) player = p.transform;
     }
 
     void Update()
     {
-        // 1. Safety Check: If player is dead or missing, stop logic
+        // Fix: Prevent enemy from rolling like a ball
+        transform.rotation = Quaternion.identity;
+
         if (player == null) return;
 
-        // 2. Check Distance
-        float distanceToPlayer = Vector2.Distance(transform.position, player.position);
+        // NEW: Stop chasing if we are being knocked back
+        if (isStunned) return;
 
-        // 3. Chase Logic
-        if (distanceToPlayer < chaseRange)
+        float distance = Vector2.Distance(transform.position, player.position);
+
+        if (distance < chaseRange)
         {
-            ChasePlayer();
+            transform.position = Vector2.MoveTowards(transform.position, player.position, speed * Time.deltaTime);
         }
     }
 
-    void ChasePlayer()
+    // --- NEW KNOCKBACK FUNCTION ---
+    public void GetKnockback(Vector2 direction, float force)
     {
-        // Move towards the player's position
-        // Vector2.MoveTowards(CurrentPosition, TargetPosition, Speed * Time)
-        transform.position = Vector2.MoveTowards(transform.position, player.position, chaseSpeed * Time.deltaTime);
-    }
+        isStunned = true; // Disable AI
 
-    // 4. DAMAGE PLAYER ON COLLISION
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        // Did we hit the player?
-        Mask_Logic playerScript = collision.gameObject.GetComponent<Mask_Logic>();
-
-        if (playerScript != null)
+        // Reset velocity for a clean hit (Using linearVelocity for Unity 6+)
+        if (rb != null)
         {
-            // Deal Damage
-            playerScript.TakeDamage(damageToPlayer);
-
-            // Optional: Knockback the player slightly so they don't get stuck inside the enemy
-            // (We can add this later if you need it)
+            rb.linearVelocity = Vector2.zero;
+            rb.AddForce(direction * force, ForceMode2D.Impulse);
         }
+
+        // Recover after 0.2s
+        Invoke("RecoverStun", 0.2f);
     }
 
-    // --- YOUR OLD HEALTH CODE BELOW ---
+    private void RecoverStun()
+    {
+        isStunned = false;
+        if (rb != null) rb.linearVelocity = Vector2.zero;
+    }
+
+    // --- COMBAT SECTION ---
     public void TakeDamage(int damage)
     {
         currentHealth -= damage;
-        // Flash White
-        if (_renderer != null) _renderer.color = Color.white;
-        Invoke("ResetColor", 0.1f);
+        Debug.Log($"{gameObject.name} took {damage} dmg. HP: {currentHealth}");
+
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.color = Color.red;
+            Invoke("ResetColor", 0.2f);
+        }
 
         if (currentHealth <= 0) Die();
     }
 
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            Debug.Log($"<color=red>Enemy touched Player! Dealt {damageToPlayer} damage.</color>");
+        }
+    }
+
     void ResetColor()
     {
-        if (_renderer != null) _renderer.color = Color.red;
+        if (spriteRenderer != null) spriteRenderer.color = originalColor;
     }
 
     void Die()
     {
+        Debug.Log("Enemy Died!");
         Destroy(gameObject);
     }
 
-    // DEBUG: Draw the chase range in the Scene view so you can tune it
-    void OnDrawGizmosSelected()
+    private void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireSphere(transform.position, chaseRange);
