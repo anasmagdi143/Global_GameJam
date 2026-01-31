@@ -6,7 +6,6 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float speed = 5f;
     [SerializeField] private LayerMask groundLayer;
     private Animator anim;
-    private bool grounded;
     private BoxCollider2D boxCollider;
     private void Awake()
     {
@@ -37,7 +36,6 @@ public class PlayerMovement : MonoBehaviour
     {
         body.linearVelocity = new Vector2(body.linearVelocity.x, speed);
         anim.SetTrigger("jump");
-        grounded = false;
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
