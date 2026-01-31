@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: AngerMask
   m_EditorClassIdentifier: Assembly-CSharp::MaskData
   maskSprite: {fileID: 6109437801827080240, guid: c078b388e5660e647b5e666d02f3086e, type: 3}
-  healthBonus: 10
+  healthBonus: -5
   speedBonus: 10
   attackDamageBonus: 10
