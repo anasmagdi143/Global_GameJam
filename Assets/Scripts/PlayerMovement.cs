@@ -5,6 +5,7 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody2D body;
     private Animator anim;
     private BoxCollider2D boxCollider;
+    private Mask_Logic maskLogic; // 1. Reference to the Mask Logic script
 
     [Header("Movement Settings")]
     [SerializeField] private float speed = 5f;
@@ -15,28 +16,37 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private Transform attackPoint;
     [SerializeField] private float attackRange = 0.5f;
     [SerializeField] private LayerMask enemyLayers;
-    [SerializeField] private int attackDamage = 10;
-    [SerializeField] private float knockbackForce = 10f; // <--- NEW SETTING
+    // We keep this as a "Backup" in case Mask_Logic is missing
+    [SerializeField] private int defaultDamage = 10;
+    [SerializeField] private float knockbackForce = 10f;
 
     private Vector3 originalScale;
 
     private void Awake()
     {
         body = GetComponent<Rigidbody2D>();
-        anim = GetComponent<Animator>();
-        if (anim == null) Debug.LogWarning("⚠️ No Animator found on this object!");
-
         boxCollider = GetComponent<BoxCollider2D>();
+
+        // 2. CRASH FIX: Look for Animator in the CHILD object (Visuals)
+        anim = GetComponentInChildren<Animator>();
+        if (anim == null) Debug.LogWarning("⚠️ No Animator found in children! Check your Visuals object.");
+
+        // 3. GET MASK LOGIC
+        maskLogic = GetComponent<Mask_Logic>();
+
         originalScale = transform.localScale;
     }
 
     private void Update()
     {
-        // 1. MOVEMENT
+        // 1. MOVEMENT (Use Mask Speed if available, otherwise default)
+        // Check if we have a mask, if yes use its speed, else use default 'speed'
+        float currentSpeed = (maskLogic != null) ? maskLogic.currentSpeed : speed;
+
         float horizontalInput = Input.GetAxis("Horizontal");
 
-        // Unity 6+ uses linearVelocity
-        body.linearVelocity = new Vector2(horizontalInput * speed, body.linearVelocity.y);
+        // Unity 6+ uses linearVelocity (use .velocity for older versions)
+        body.linearVelocity = new Vector2(horizontalInput * currentSpeed, body.linearVelocity.y);
 
         // 2. FLIP CHARACTER
         if (horizontalInput > 0.01f)
@@ -48,7 +58,7 @@ public class PlayerMovement : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded())
             Jump();
 
-        // 4. ATTACK (Left Click)
+        // 4. ATTACK
         if (Input.GetMouseButtonDown(0))
         {
             Attack();
@@ -64,14 +74,11 @@ public class PlayerMovement : MonoBehaviour
 
     private void Attack()
     {
-        // A. Trigger Animation
         if (anim != null) anim.SetTrigger("attack");
 
-        // B. Detect Enemies
         Vector3 point = (attackPoint == null) ? transform.position : attackPoint.position;
         Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(point, attackRange, enemyLayers);
 
-        // C. Deal Damage & Apply Knockback
         foreach (Collider2D enemy in hitEnemies)
         {
             Debug.Log($"We hit {enemy.name}");
@@ -79,11 +86,16 @@ public class PlayerMovement : MonoBehaviour
 
             if (enemyScript != null)
             {
-                // 1. Damage
-                enemyScript.TakeDamage(attackDamage);
+                // 4. DYNAMIC DAMAGE CALCULATION
+                // "If maskLogic exists, use its Attack. Otherwise, use default 10."
+                int finalDamage = (maskLogic != null) ? maskLogic.currentAttack : defaultDamage;
 
-                // 2. Knockback (NEW)
-                // Calculate direction: from Player -> Enemy
+                Debug.Log($"Dealing {finalDamage} Damage (Source: {(maskLogic != null ? "Mask" : "Default")})");
+
+                // Deal Damage
+                enemyScript.TakeDamage(finalDamage);
+
+                // Apply Knockback
                 Vector2 direction = (enemy.transform.position - transform.position).normalized;
                 enemyScript.GetKnockback(direction, knockbackForce);
             }
