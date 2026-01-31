@@ -7,18 +7,65 @@ public class MenuButton : MonoBehaviour
     public string gameSceneName = "Forest";
 
     [Header("Menu Objects")]
-    public GameObject settingsWindow; // Drag your 'Settings Menu' Canvas here
-    public GameObject menuContainer;  // Drag your 'Menu Buttons' parent object here
+    public GameObject settingsWindow;
+    public GameObject menuContainer;
+
+    [Header("Leaf Settings")]
+    public GameObject leafSelector;
+    public float padding = 1.5f; // Distance from the LEFT edge of the text
+    public float rotationSpeed = 200f; // Speed of the spin
 
     void Update()
     {
-        // 1. Safety Check: If Settings is open, stop listening for sprite clicks
+        // Hide leaf if settings are open
         if (settingsWindow != null && settingsWindow.activeSelf)
+        {
+            if (leafSelector != null) leafSelector.SetActive(false);
             return;
+        }
+
+        HandleHover();
 
         if (Input.GetMouseButtonDown(0))
         {
             DetectClick();
+        }
+    }
+
+    void HandleHover()
+    {
+        if (leafSelector == null) return;
+
+        Vector2 mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+        RaycastHit2D hit = Physics2D.Raycast(mousePos, Vector2.zero);
+
+        if (hit.collider != null)
+        {
+            if (hit.collider.name == "play_gamejam" ||
+                hit.collider.name == "settings_gamejam" ||
+                hit.collider.name == "exit_gamejam")
+            {
+                leafSelector.SetActive(true);
+
+                // --- POSITION LOGIC ---
+                float halfWidth = hit.collider.bounds.extents.x;
+                float leftEdgeX = hit.transform.position.x - halfWidth;
+                Vector3 newPos = new Vector3(leftEdgeX - padding, hit.transform.position.y, hit.transform.position.z);
+
+                leafSelector.transform.position = newPos;
+
+                // --- ROTATION LOGIC (UPDATED TO X) ---
+                // Vector3.right = Rotate around X axis (Vertical flip effect)
+                leafSelector.transform.Rotate(Vector3.right * rotationSpeed * Time.deltaTime);
+            }
+            else
+            {
+                leafSelector.SetActive(false);
+            }
+        }
+        else
+        {
+            leafSelector.SetActive(false);
         }
     }
 
@@ -39,17 +86,14 @@ public class MenuButton : MonoBehaviour
             }
             else if (hit.collider.name == "settings_gamejam")
             {
-                // OPEN Settings, HIDE Menu
                 if (settingsWindow != null) settingsWindow.SetActive(true);
                 if (menuContainer != null) menuContainer.SetActive(false);
             }
         }
     }
 
-    // Link this function to your UI "Back" button
     public void CloseSettings()
     {
-        // CLOSE Settings, SHOW Menu
         if (settingsWindow != null) settingsWindow.SetActive(false);
         if (menuContainer != null) menuContainer.SetActive(true);
     }
