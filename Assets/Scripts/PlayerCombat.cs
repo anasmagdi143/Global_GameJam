@@ -55,6 +55,7 @@ public class PlayerCombat : MonoBehaviour
             if (enemyScript != null)
             {
                 int damage = (maskLogic != null) ? maskLogic.currentAttack : 10;
+                Debug.Log($" SWORD HIT {enemy.name} for {damage} damage!");
                 enemyScript.TakeDamage(damage);
             }
         }
