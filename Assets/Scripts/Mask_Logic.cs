@@ -103,7 +103,7 @@ public class Mask_Logic : MonoBehaviour
         // Updated Debug Log
         Debug.Log($"Stats: HP {currentHealth} | SPD {currentSpeed} | ATK {currentAttack} | Sanity {currentSanity}");
     }
-    public void TakeDamage()
+    public void TakeDamage(int damageToPlayer)
     {
       currentHealth-= damage;
         if (currentHealth < 0)
