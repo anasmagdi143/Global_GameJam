@@ -17186,7 +17186,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 50, y: -50}
+  m_AnchoredPosition: {x: 66, y: -62}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &666995086
@@ -24368,7 +24368,7 @@ MonoBehaviour:
   playerScript: {fileID: 1552509051}
   heartContainer: {fileID: 666995084}
   heartPrefab: {fileID: 1088157048616070464, guid: 4357e9734a99cb94e8bc441028d3884f, type: 3}
-  healthPerHeart: 2
+  healthPerHeart: 10
   skullContainer: {fileID: 1559162394}
   skullPrefab: {fileID: 7853227623461228654, guid: 17709263cb9231a44af05509c9ab206a, type: 3}
   sanityPerSkull: 10
@@ -44653,9 +44653,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 904492676}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 1}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -50, y: -50}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 66, y: 72}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1559162396
