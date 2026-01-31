@@ -4,11 +4,15 @@ public class PlayerMovement : MonoBehaviour
 {
     private Rigidbody2D body;
     [SerializeField] private float speed = 5f;
+    [SerializeField] private LayerMask groundLayer;
     private Animator anim;
+    private bool grounded;
+    private BoxCollider2D boxCollider;
     private void Awake()
     {
         body = GetComponent<Rigidbody2D>();
         anim= GetComponent<Animator>();
+        boxCollider = GetComponent<BoxCollider2D>();
     }
     private void Update()
     {
@@ -22,11 +26,29 @@ public class PlayerMovement : MonoBehaviour
         {
             transform.localScale = new Vector3(-1,1,1);
         }
-        if (Input.GetKey(KeyCode.Space))
+        if (Input.GetKey(KeyCode.Space) && isGrounded())
         {
-            body.linearVelocity = new Vector2(body.linearVelocity.x, speed);
+            Jump();
         }
         anim.SetBool("run", horizontalInput != 0);
+        anim.SetBool("grounded", isGrounded());
+    }
+    private void Jump()
+    {
+        body.linearVelocity = new Vector2(body.linearVelocity.x, speed);
+        anim.SetTrigger("jump");
+        grounded = false;
+    }
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if(collision.gameObject.CompareTag("ground"))
+        {
+        }
+    }
+    private bool isGrounded()
+    {
+        RaycastHit2D raycastHit = Physics2D.BoxCast(boxCollider.bounds.center, boxCollider.bounds.size, 0, Vector2.down, 0.1f, groundLayer);
+        return false;
     }
 
 }

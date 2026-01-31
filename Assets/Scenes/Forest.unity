@@ -268,9 +268,9 @@ GameObject:
   - component: {fileID: 16475642}
   - component: {fileID: 16475644}
   - component: {fileID: 16475643}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (29)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -406,9 +406,9 @@ GameObject:
   - component: {fileID: 33042029}
   - component: {fileID: 33042031}
   - component: {fileID: 33042030}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (24)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1910,9 +1910,9 @@ GameObject:
   - component: {fileID: 173371110}
   - component: {fileID: 173371112}
   - component: {fileID: 173371111}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (30)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2860,9 +2860,9 @@ GameObject:
   - component: {fileID: 236537959}
   - component: {fileID: 236537961}
   - component: {fileID: 236537960}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (20)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2998,9 +2998,9 @@ GameObject:
   - component: {fileID: 240152682}
   - component: {fileID: 240152684}
   - component: {fileID: 240152683}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (15)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3592,9 +3592,9 @@ GameObject:
   - component: {fileID: 300585567}
   - component: {fileID: 300585569}
   - component: {fileID: 300585568}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (19)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4916,7 +4916,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0062473416, y: -0.0074774027}
+  m_Offset: {x: -0.6510482, y: -0.0074774027}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -4926,7 +4926,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.7805172, y: 2.14975}
+  m_Size: {x: 1.4678864, y: 2.14975}
   m_EdgeRadius: 0.19
 --- !u!114 &414241754
 MonoBehaviour:
@@ -4941,6 +4941,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   speed: 5
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!95 &414241755
 Animator:
   serializedVersion: 7
@@ -4974,9 +4977,9 @@ GameObject:
   - component: {fileID: 422905163}
   - component: {fileID: 422905165}
   - component: {fileID: 422905164}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (7)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5834,9 +5837,9 @@ GameObject:
   - component: {fileID: 497097650}
   - component: {fileID: 497097652}
   - component: {fileID: 497097651}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (18)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8371,9 +8374,9 @@ GameObject:
   - component: {fileID: 699576102}
   - component: {fileID: 699576101}
   - component: {fileID: 699576100}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (2)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -10239,9 +10242,9 @@ GameObject:
   - component: {fileID: 826041081}
   - component: {fileID: 826041080}
   - component: {fileID: 826041082}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -10468,9 +10471,9 @@ GameObject:
   - component: {fileID: 837574065}
   - component: {fileID: 837574067}
   - component: {fileID: 837574066}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (28)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -11230,9 +11233,9 @@ GameObject:
   - component: {fileID: 887554727}
   - component: {fileID: 887554726}
   - component: {fileID: 887554725}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (8)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -13232,9 +13235,9 @@ GameObject:
   - component: {fileID: 1019123344}
   - component: {fileID: 1019123346}
   - component: {fileID: 1019123345}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (6)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -14541,9 +14544,9 @@ GameObject:
   - component: {fileID: 1102008512}
   - component: {fileID: 1102008511}
   - component: {fileID: 1102008510}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (4)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -14952,9 +14955,9 @@ GameObject:
   - component: {fileID: 1153774704}
   - component: {fileID: 1153774706}
   - component: {fileID: 1153774705}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (17)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15545,9 +15548,9 @@ GameObject:
   - component: {fileID: 1176634273}
   - component: {fileID: 1176634272}
   - component: {fileID: 1176634271}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (12)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15927,9 +15930,9 @@ GameObject:
   - component: {fileID: 1201792755}
   - component: {fileID: 1201792754}
   - component: {fileID: 1201792753}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (10)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -17815,9 +17818,9 @@ GameObject:
   - component: {fileID: 1421230612}
   - component: {fileID: 1421230614}
   - component: {fileID: 1421230613}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (14)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -19318,9 +19321,9 @@ GameObject:
   - component: {fileID: 1493473368}
   - component: {fileID: 1493473367}
   - component: {fileID: 1493473366}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (1)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -19456,9 +19459,9 @@ GameObject:
   - component: {fileID: 1497309833}
   - component: {fileID: 1497309835}
   - component: {fileID: 1497309834}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (25)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -19776,9 +19779,9 @@ GameObject:
   - component: {fileID: 1540523624}
   - component: {fileID: 1540523623}
   - component: {fileID: 1540523622}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (3)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -20187,9 +20190,9 @@ GameObject:
   - component: {fileID: 1558667695}
   - component: {fileID: 1558667697}
   - component: {fileID: 1558667696}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (5)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -20598,9 +20601,9 @@ GameObject:
   - component: {fileID: 1582809112}
   - component: {fileID: 1582809114}
   - component: {fileID: 1582809113}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (21)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -20736,9 +20739,9 @@ GameObject:
   - component: {fileID: 1588863471}
   - component: {fileID: 1588863473}
   - component: {fileID: 1588863472}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (22)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -21693,9 +21696,9 @@ GameObject:
   - component: {fileID: 1662572254}
   - component: {fileID: 1662572256}
   - component: {fileID: 1662572255}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (13)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -22013,9 +22016,9 @@ GameObject:
   - component: {fileID: 1691251998}
   - component: {fileID: 1691252000}
   - component: {fileID: 1691251999}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (23)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -25169,9 +25172,9 @@ GameObject:
   - component: {fileID: 1901962011}
   - component: {fileID: 1901962013}
   - component: {fileID: 1901962012}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (26)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -25489,9 +25492,9 @@ GameObject:
   - component: {fileID: 1906808487}
   - component: {fileID: 1906808489}
   - component: {fileID: 1906808488}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (16)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -25627,9 +25630,9 @@ GameObject:
   - component: {fileID: 1915454330}
   - component: {fileID: 1915454332}
   - component: {fileID: 1915454331}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (11)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -25940,9 +25943,9 @@ GameObject:
   - component: {fileID: 1952943941}
   - component: {fileID: 1952943943}
   - component: {fileID: 1952943942}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (27)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -27946,9 +27949,9 @@ GameObject:
   - component: {fileID: 2138400366}
   - component: {fileID: 2138400368}
   - component: {fileID: 2138400367}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ground (9)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
