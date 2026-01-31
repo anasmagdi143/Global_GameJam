@@ -1,9 +1,14 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class Mask_Logic : MonoBehaviour
 {
-    [Header("Components")]
-    private SpriteRenderer _spriteRenderer;
+    [Header("Visual Setup")]
+    [SerializeField] private SpriteRenderer visualRenderer;
+
+    [Header("Floating Animation")]
+    [SerializeField] private float floatSpeed = 2f;  // How fast?
+    [SerializeField] private float floatHeight = 0.1f; // How far?
+    private Vector3 initialLocalPosition; // Stores where the child started
 
     [Header("Base Stats")]
     [SerializeField] private int baseHealth = 10;
@@ -12,12 +17,12 @@ public class Mask_Logic : MonoBehaviour
     [SerializeField] private int baseSanity = 50;
 
     [Header("Mask Inventory")]
-    public MaskData idleMask;  // KEY 1 
-    public MaskData angerMask; // KEY 2
-    public MaskData joyMask;   // KEY 3
-    public MaskData fearMask;  // KEY 4
+    public MaskData idleMask;
+    public MaskData angerMask;
+    public MaskData joyMask;
+    public MaskData fearMask;
 
-    [Header("Current Stats (Read Only)")]
+    // Properties
     public int currentHealth { get; private set; }
     public int currentAttack { get; private set; }
     public int currentSpeed { get; private set; }
@@ -27,45 +32,71 @@ public class Mask_Logic : MonoBehaviour
 
     void Start()
     {
-        _spriteRenderer = GetComponent<SpriteRenderer>();
+        if (visualRenderer == null)
+        {
+            visualRenderer = GetComponentInChildren<SpriteRenderer>();
+        }
+
+        // Remember where the child was placed originally
+        if (visualRenderer != null)
+        {
+            initialLocalPosition = visualRenderer.transform.localPosition;
+        }
 
         currentSanity = baseSanity;
-
-        // Manual Start (No Sanity Cost)
-        activeMask = idleMask;
-        CalculateStats(idleMask);
-        UpdateVisuals(idleMask);
+        EquipMask(idleMask);
     }
 
     void Update()
     {
+        // 1. INPUT
         if (Input.GetKeyDown(KeyCode.Alpha1)) EquipMask(idleMask);
         if (Input.GetKeyDown(KeyCode.Alpha2)) EquipMask(angerMask);
         if (Input.GetKeyDown(KeyCode.Alpha3)) EquipMask(joyMask);
         if (Input.GetKeyDown(KeyCode.Alpha4)) EquipMask(fearMask);
+
+        // 2. FLOATING ANIMATION
+        if (visualRenderer != null)
+        {
+            // Math: Calculate a new Y based on Time
+            float newY = Mathf.Sin(Time.time * floatSpeed) * floatHeight;
+
+            // Apply it relative to the original position
+            visualRenderer.transform.localPosition = initialLocalPosition + new Vector3(0, newY, 0);
+        }
     }
 
     void EquipMask(MaskData mask)
     {
         if (activeMask == mask) return;
-        Debug.Log($"---> SWITCHING MASK to {(mask != null ? mask.name : "Null")}");
 
-        currentSanity -= 10;
+        if (activeMask != null)
+        {
+            currentSanity -= 10;
+            Debug.Log($"🧠 Sanity Drained! Remaining: {currentSanity}");
+        }
+
+        if (currentSanity <= 0)
+        {
+            DieOfMadness();
+            return;
+        }
+
         activeMask = mask;
-
         CalculateStats(mask);
-        UpdateVisuals(mask);
+
+        if (visualRenderer != null && mask != null && mask.maskSprite != null)
+        {
+            visualRenderer.sprite = mask.maskSprite;
+        }
+
+        Debug.Log($"Equipped {mask.name} | ATK: {currentAttack} | SPD: {currentSpeed}");
     }
 
-    void UpdateVisuals(MaskData mask)
+    void DieOfMadness()
     {
-        if (mask == null) return;
-
-        // ONLY CHANGE THE SPRITE (No Animator code here!)
-        if (_spriteRenderer != null && mask.maskSprite != null)
-        {
-            _spriteRenderer.sprite = mask.maskSprite;
-        }
+        Debug.Log("<color=red> SANITY REACHED 0. The Player has been consumed by the masks.</color>");
+        Destroy(gameObject);
     }
 
     void CalculateStats(MaskData newMask)
@@ -77,14 +108,17 @@ public class Mask_Logic : MonoBehaviour
         currentAttack = baseAttack + attBoost;
         currentHealth = baseHealth + hpBoost;
         currentSpeed = (int)(baseSpeed + spdBoost);
-        Debug.Log($"STATS UPDATED || HP: {currentHealth} | ATK: {currentAttack} | SPD: {currentSpeed} | SANITY: {currentSanity}");
     }
 
-    // Allow enemies to hurt us
     public void TakeDamage(int damage)
     {
         currentHealth -= damage;
-        if (currentHealth < 0) currentHealth = 0;
-        Debug.Log($"Ouch! HP: {currentHealth}");
+        Debug.Log($"Player HP: {currentHealth}");
+
+        if (currentHealth <= 0)
+        {
+            Debug.Log("Player died from damage!");
+            Destroy(gameObject);
+        }
     }
 }
