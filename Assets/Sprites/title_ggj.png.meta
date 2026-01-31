@@ -1,19 +1,37 @@
 fileFormatVersion: 2
-guid: 1d6a174ebdf9f0046b92cba07c9a34ce
+guid: 3ed31eac269fa1f4abb244f965a6d526
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8808931003460666959
-    second: exit_gamejam_0
+      213: -4161775734103507612
+    second: title_ggj_0
   - first:
-      213: 88017421335425336
-    second: exit_gamejam_1
+      213: -215812797682045476
+    second: title_ggj_1
   - first:
-      213: 3974542615699809123
-    second: exit_gamejam_2
+      213: 322012607980989743
+    second: title_ggj_2
   - first:
-      213: -8631470215097259605
-    second: exit_gamejam_3
+      213: -8197735242511105127
+    second: title_ggj_3
+  - first:
+      213: 2380886761041408076
+    second: title_ggj_4
+  - first:
+      213: -3109729495720304968
+    second: title_ggj_5
+  - first:
+      213: -5749221224785979212
+    second: title_ggj_6
+  - first:
+      213: -1063618442027198378
+    second: title_ggj_7
+  - first:
+      213: -7533130765065762061
+    second: title_ggj_8
+  - first:
+      213: 8688872095482362430
+    second: title_ggj_9
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -148,13 +166,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: exit_gamejam_0
+      name: title_ggj_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 16
-        width: 174
-        height: 344
+        y: 769
+        width: 109
+        height: 191
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -163,20 +181,196 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1b93dcf8ce360c580800000000000000
-      internalID: -8808931003460666959
+      spriteID: 46d7be515076e36c0800000000000000
+      internalID: -4161775734103507612
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: exit_gamejam_1
+      name: title_ggj_1
       rect:
         serializedVersion: 2
-        x: 176
+        x: 96
+        y: 767
+        width: 103
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddad286767410df0800000000000000
+      internalID: -215812797682045476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: title_ggj_2
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 761
+        width: 121
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d67e7c2c4087400800000000000000
+      internalID: 322012607980989743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: title_ggj_3
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 769
+        width: 350
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993cc6bfa3bcb3e80800000000000000
+      internalID: -8197735242511105127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: title_ggj_4
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 824
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40bd4a05eb9a0120800000000000000
+      internalID: 2380886761041408076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: title_ggj_5
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 817
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be590cef7508d4d0800000000000000
+      internalID: -3109729495720304968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: title_ggj_6
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 553
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8de79b1c9a630b0800000000000000
+      internalID: -5749221224785979212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: title_ggj_7
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 545
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6581a6a89a44d31f0800000000000000
+      internalID: -1063618442027198378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: title_ggj_8
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 7
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa40bd3b71f47790800000000000000
+      internalID: -7533130765065762061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: title_ggj_9
+      rect:
+        serializedVersion: 2
+        x: 1188
         y: 0
-        width: 151
-        height: 263
+        width: 5
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -185,52 +379,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8317ebcd063b83100800000000000000
-      internalID: 88017421335425336
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: exit_gamejam_2
-      rect:
-        serializedVersion: 2
-        x: 329
-        y: 16
-        width: 80
-        height: 247
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 36360717379682730800000000000000
-      internalID: 3974542615699809123
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: exit_gamejam_3
-      rect:
-        serializedVersion: 2
-        x: 410
-        y: 16
-        width: 132
-        height: 247
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ba963c3229bd63880800000000000000
-      internalID: -8631470215097259605
+      spriteID: e3ab70e9223159870800000000000000
+      internalID: 8688872095482362430
       vertices: []
       indices: 
       edges: []
@@ -249,10 +399,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      exit_gamejam_0: -8808931003460666959
-      exit_gamejam_1: 88017421335425336
-      exit_gamejam_2: 3974542615699809123
-      exit_gamejam_3: -8631470215097259605
+      title_ggj_0: -4161775734103507612
+      title_ggj_1: -215812797682045476
+      title_ggj_2: 322012607980989743
+      title_ggj_3: -8197735242511105127
+      title_ggj_4: 2380886761041408076
+      title_ggj_5: -3109729495720304968
+      title_ggj_6: -5749221224785979212
+      title_ggj_7: -1063618442027198378
+      title_ggj_8: -7533130765065762061
+      title_ggj_9: 8688872095482362430
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
