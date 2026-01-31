@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: IdleMask
   m_EditorClassIdentifier: Assembly-CSharp::MaskData
   maskSprite: {fileID: -2413806693520163455, guid: af06c30a12bb2e048bb9de31b21f1c47, type: 3}
-  healthBonus: 10
-  speedBonus: 10
-  attackDamageBonus: 10
+  healthBonus: 0
+  speedBonus: 0
+  attackDamageBonus: 0

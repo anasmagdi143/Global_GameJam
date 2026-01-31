@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MaskData
   maskSprite: {fileID: -33418492288670496, guid: b05921d9fa93fd043a3f935b49cc5eb0, type: 3}
   healthBonus: 15
-  speedBonus: 15
+  speedBonus: 3
   attackDamageBonus: 15
