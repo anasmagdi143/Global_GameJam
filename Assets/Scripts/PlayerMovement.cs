@@ -25,6 +25,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        Debug.Log("Is Grounded: " + isGrounded());
         // 1. MOVEMENT (Press Keys)
         float horizontalInput = Input.GetAxis("Horizontal");
 

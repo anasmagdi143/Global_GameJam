@@ -7905,7 +7905,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e448ea6ccb78f744faaae188fc5dff5b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  speed: 5
+  speed: 7
+  jumpPower: 10
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
