@@ -48,6 +48,7 @@ public class Mask_Logic : MonoBehaviour
     void EquipMask(MaskData mask)
     {
         if (activeMask == mask) return;
+        Debug.Log($"---> SWITCHING MASK to {(mask != null ? mask.name : "Null")}");
 
         currentSanity -= 10;
         activeMask = mask;
@@ -76,6 +77,7 @@ public class Mask_Logic : MonoBehaviour
         currentAttack = baseAttack + attBoost;
         currentHealth = baseHealth + hpBoost;
         currentSpeed = (int)(baseSpeed + spdBoost);
+        Debug.Log($"STATS UPDATED || HP: {currentHealth} | ATK: {currentAttack} | SPD: {currentSpeed} | SANITY: {currentSanity}");
     }
 
     // Allow enemies to hurt us
