@@ -1,78 +1,90 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement; // Needed to reload the level
 
 public class PlayerStatsUI : MonoBehaviour
 {
     [Header("References")]
-    public Mask_Logic playerScript; // Drag your Player object here
+    public Mask_Logic playerScript;
+
+    [Header("Game Over Setup")]
+    public GameObject gameOverScreen; // Drag your Game Over Image here
 
     [Header("Heart Setup")]
-    public GameObject heartContainer; // Drag the "HeartContainer" object here
-    public GameObject heartPrefab;    // Drag the "HeartIcon" prefab here
-    public int healthPerHeart = 2;    // Example: 10 Health / 2 = 5 Hearts
+    public GameObject heartContainer;
+    public GameObject heartPrefab;
+    public int healthPerHeart = 10;
 
     [Header("Skull Setup")]
-    public GameObject skullContainer; // Drag the "SkullContainer" object here
-    public GameObject skullPrefab;    // Drag the "SkullIcon" prefab here
-    public int sanityPerSkull = 10;   // Example: 50 Sanity / 10 = 5 Skulls
+    public GameObject skullContainer;
+    public GameObject skullPrefab;
+    public int sanityPerSkull = 10;
 
-    // We use these to check if stats changed so we don't lag the game
     private int lastHealth = -1;
     private int lastSanity = -1;
 
+    void Start()
+    {
+        // Ensure Game Over screen is hidden when game starts
+        if (gameOverScreen != null) gameOverScreen.SetActive(false);
+    }
+
     void Update()
     {
-        if (playerScript == null) return;
+        // --- DEATH LOGIC ---
+        if (playerScript == null)
+        {
+            HandleDeath();
+            return;
+        }
 
-        // 1. Check if Health changed
+        // --- NORMAL GAMEPLAY LOGIC ---
         if (playerScript.currentHealth != lastHealth)
         {
-            UpdateHearts();
+            UpdateHearts(playerScript.currentHealth);
             lastHealth = playerScript.currentHealth;
         }
 
-        // 2. Check if Sanity changed
         if (playerScript.currentSanity != lastSanity)
         {
-            UpdateSkulls();
+            UpdateSkulls(playerScript.currentSanity);
             lastSanity = playerScript.currentSanity;
         }
     }
 
-    void UpdateHearts()
+    void HandleDeath()
     {
-        // Clear old hearts
-        foreach (Transform child in heartContainer.transform)
+        // 1. Clear the UI icons
+        if (heartContainer.transform.childCount > 0) UpdateHearts(0);
+        if (skullContainer.transform.childCount > 0) UpdateSkulls(0);
+
+        // 2. Show the Game Over Screen
+        if (gameOverScreen != null)
         {
-            Destroy(child.gameObject);
+            gameOverScreen.SetActive(true);
         }
 
-        // Math: 10 Health / 2 = 5 Hearts
-        // Mathf.Max(0, ...) ensures we don't crash if health is negative
-        int heartCount = Mathf.Max(0, playerScript.currentHealth / healthPerHeart);
-
-        // Create new hearts
-        for (int i = 0; i < heartCount; i++)
+        // 3. Restart Level on Click or 'R' Key
+        if (Input.GetKeyDown(KeyCode.R) || Input.GetMouseButtonDown(0))
         {
-            Instantiate(heartPrefab, heartContainer.transform);
+            // Reloads the currently active scene
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }
     }
 
-    void UpdateSkulls()
+    void UpdateHearts(int currentVal)
     {
-        // Clear old skulls
-        foreach (Transform child in skullContainer.transform)
-        {
-            Destroy(child.gameObject);
-        }
+        foreach (Transform child in heartContainer.transform) Destroy(child.gameObject);
+        if (currentVal <= 0) return;
+        int heartCount = Mathf.CeilToInt((float)currentVal / healthPerHeart);
+        for (int i = 0; i < heartCount; i++) Instantiate(heartPrefab, heartContainer.transform);
+    }
 
-        // Math: 50 Sanity / 10 = 5 Skulls
-        int skullCount = Mathf.Max(0, playerScript.currentSanity / sanityPerSkull);
-
-        // Create new skulls
-        for (int i = 0; i < skullCount; i++)
-        {
-            Instantiate(skullPrefab, skullContainer.transform);
-        }
+    void UpdateSkulls(int currentVal)
+    {
+        foreach (Transform child in skullContainer.transform) Destroy(child.gameObject);
+        if (currentVal <= 0) return;
+        int skullCount = Mathf.CeilToInt((float)currentVal / sanityPerSkull);
+        for (int i = 0; i < skullCount; i++) Instantiate(skullPrefab, skullContainer.transform);
     }
 }
