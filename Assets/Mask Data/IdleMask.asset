@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8edd140dafaf0b4b8ba65f6d5321728, type: 3}
   m_Name: IdleMask
   m_EditorClassIdentifier: Assembly-CSharp::MaskData
-  maskSprite: {fileID: -2234305839978177153, guid: f01b7195895761f47bcdbe0a7c58fc8e, type: 3}
-  animatorOverride: {fileID: 22100000, guid: 9cbaa7be4b06f184ca2da6291ea621b5, type: 2}
+  maskSprite: {fileID: -2413806693520163455, guid: af06c30a12bb2e048bb9de31b21f1c47, type: 3}
   healthBonus: 10
   speedBonus: 10
   attackDamageBonus: 10
