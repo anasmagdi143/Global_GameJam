@@ -230,12 +230,6 @@ TextureImporter:
   - first:
       213: -8068105511940984996
     second: calmattack_75
-  - first:
-      213: 1600716952383899114
-    second: calmattack_76
-  - first:
-      213: 2837860692363620105
-    second: calmattack_77
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -303,7 +297,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 8192
+    maxTextureSize: 16384
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -375,8 +369,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -395,10 +389,10 @@ TextureImporter:
       name: calmattack_1
       rect:
         serializedVersion: 2
-        x: 240
+        x: 480
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -417,10 +411,10 @@ TextureImporter:
       name: calmattack_2
       rect:
         serializedVersion: 2
-        x: 480
+        x: 960
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -439,10 +433,10 @@ TextureImporter:
       name: calmattack_3
       rect:
         serializedVersion: 2
-        x: 720
+        x: 1440
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -461,10 +455,10 @@ TextureImporter:
       name: calmattack_4
       rect:
         serializedVersion: 2
-        x: 960
+        x: 1920
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -483,10 +477,10 @@ TextureImporter:
       name: calmattack_5
       rect:
         serializedVersion: 2
-        x: 1200
+        x: 2400
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -505,10 +499,10 @@ TextureImporter:
       name: calmattack_6
       rect:
         serializedVersion: 2
-        x: 1440
+        x: 2880
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -527,10 +521,10 @@ TextureImporter:
       name: calmattack_7
       rect:
         serializedVersion: 2
-        x: 1680
+        x: 3360
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -549,10 +543,10 @@ TextureImporter:
       name: calmattack_8
       rect:
         serializedVersion: 2
-        x: 1920
+        x: 3840
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -571,10 +565,10 @@ TextureImporter:
       name: calmattack_9
       rect:
         serializedVersion: 2
-        x: 2160
+        x: 4320
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -593,10 +587,10 @@ TextureImporter:
       name: calmattack_10
       rect:
         serializedVersion: 2
-        x: 2400
+        x: 4800
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -615,10 +609,10 @@ TextureImporter:
       name: calmattack_11
       rect:
         serializedVersion: 2
-        x: 2640
+        x: 5280
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -637,10 +631,10 @@ TextureImporter:
       name: calmattack_12
       rect:
         serializedVersion: 2
-        x: 2880
+        x: 5760
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -659,10 +653,10 @@ TextureImporter:
       name: calmattack_13
       rect:
         serializedVersion: 2
-        x: 3120
+        x: 6240
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -681,10 +675,10 @@ TextureImporter:
       name: calmattack_14
       rect:
         serializedVersion: 2
-        x: 3360
+        x: 6720
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -703,10 +697,10 @@ TextureImporter:
       name: calmattack_15
       rect:
         serializedVersion: 2
-        x: 3600
+        x: 7200
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -725,10 +719,10 @@ TextureImporter:
       name: calmattack_16
       rect:
         serializedVersion: 2
-        x: 3840
+        x: 7680
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -747,10 +741,10 @@ TextureImporter:
       name: calmattack_17
       rect:
         serializedVersion: 2
-        x: 4080
+        x: 8160
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -769,10 +763,10 @@ TextureImporter:
       name: calmattack_18
       rect:
         serializedVersion: 2
-        x: 4320
+        x: 8640
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -791,10 +785,10 @@ TextureImporter:
       name: calmattack_19
       rect:
         serializedVersion: 2
-        x: 4560
+        x: 9120
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -813,10 +807,10 @@ TextureImporter:
       name: calmattack_20
       rect:
         serializedVersion: 2
-        x: 4800
+        x: 9600
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -835,10 +829,10 @@ TextureImporter:
       name: calmattack_21
       rect:
         serializedVersion: 2
-        x: 5040
+        x: 10080
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -857,10 +851,10 @@ TextureImporter:
       name: calmattack_22
       rect:
         serializedVersion: 2
-        x: 5280
+        x: 10560
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -879,10 +873,10 @@ TextureImporter:
       name: calmattack_23
       rect:
         serializedVersion: 2
-        x: 5520
+        x: 11040
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -901,10 +895,10 @@ TextureImporter:
       name: calmattack_24
       rect:
         serializedVersion: 2
-        x: 5760
+        x: 11520
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -923,10 +917,10 @@ TextureImporter:
       name: calmattack_25
       rect:
         serializedVersion: 2
-        x: 6000
+        x: 12000
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -945,10 +939,10 @@ TextureImporter:
       name: calmattack_26
       rect:
         serializedVersion: 2
-        x: 6240
+        x: 12480
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -967,10 +961,10 @@ TextureImporter:
       name: calmattack_27
       rect:
         serializedVersion: 2
-        x: 6480
+        x: 12960
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -989,10 +983,10 @@ TextureImporter:
       name: calmattack_28
       rect:
         serializedVersion: 2
-        x: 6720
+        x: 13440
         y: 0
-        width: 240
-        height: 135
+        width: 480
+        height: 270
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1007,143 +1001,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: calmattack_29
-      rect:
-        serializedVersion: 2
-        x: 6960
-        y: 0
-        width: 240
-        height: 135
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e0550accbeec7d030800000000000000
-      internalID: 3519509145959027982
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_30
-      rect:
-        serializedVersion: 2
-        x: 7200
-        y: 0
-        width: 240
-        height: 135
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b4fc283d23bdd5ba0800000000000000
-      internalID: -6098477309046370485
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_31
-      rect:
-        serializedVersion: 2
-        x: 7440
-        y: 0
-        width: 240
-        height: 135
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7c7a81451e6f36310800000000000000
-      internalID: 1397231757053962183
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_32
-      rect:
-        serializedVersion: 2
-        x: 7680
-        y: 0
-        width: 240
-        height: 135
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d01f4efd657605070800000000000000
-      internalID: 8093082153205952781
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_33
-      rect:
-        serializedVersion: 2
-        x: 7920
-        y: 0
-        width: 240
-        height: 135
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d917b46776adaab20800000000000000
-      internalID: 3146567427572855197
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_34
-      rect:
-        serializedVersion: 2
-        x: 8160
-        y: 0
-        width: 240
-        height: 135
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 030c3784ffeb1ae80800000000000000
-      internalID: -8169038245431885776
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 2419579ac153a024581ebae56f71049e
+    spriteID: c7477b212e90e2541a7e5a03f63baf04
     internalID: 0
     vertices: []
     indices: 
@@ -1153,7 +1015,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":35.0,"y":1.0},"gridSpriteSize":{"x":240.0,"y":135.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":29.0,"y":1.0},"gridSpriteSize":{"x":480.0,"y":270.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       calmattack_0: 8062605461417784448
       calmattack_1: -2409380832437179944
@@ -1177,13 +1039,7 @@ TextureImporter:
       calmattack_26: -6782385314446259750
       calmattack_27: -2659533398055137885
       calmattack_28: -2234305839978177153
-      calmattack_29: 3519509145959027982
       calmattack_3: -6166022872216005106
-      calmattack_30: -6098477309046370485
-      calmattack_31: 1397231757053962183
-      calmattack_32: 8093082153205952781
-      calmattack_33: 3146567427572855197
-      calmattack_34: -8169038245431885776
       calmattack_4: 2850640178536227915
       calmattack_5: -7170739009849194123
       calmattack_6: -999706022427907965
