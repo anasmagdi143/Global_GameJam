@@ -10,7 +10,6 @@ public class Mask_Logic : MonoBehaviour
     [SerializeField] private int baseAttack = 20;
     [SerializeField] private float baseSpeed = 5.0f;
     [SerializeField] private int baseSanity = 50;
-    [SerializeField] private int damage = 10;
 
     [Header("Mask Inventory")]
     public MaskData idleMask;  // KEY 1 
@@ -28,66 +27,44 @@ public class Mask_Logic : MonoBehaviour
 
     void Start()
     {
-        // 1. Find the SpriteRenderer component
         _spriteRenderer = GetComponent<SpriteRenderer>();
 
-        // 2. Set Sanity to Full (50)
         currentSanity = baseSanity;
 
-        // 3. MANUAL EQUIP (This is the fix!)
-        // Instead of calling EquipMask() which costs 10 sanity,
-        // we just set the variables manually for free.
+        // Manual Start (No Sanity Cost)
         activeMask = idleMask;
-
-        // Calculate the stats for the idle mask
         CalculateStats(idleMask);
-
-        // Set the sprite manually
-        if (idleMask != null && idleMask.maskSprite != null)
-        {
-            _spriteRenderer.sprite = idleMask.maskSprite;
-        }
-
-      
+        UpdateVisuals(idleMask);
     }
 
     void Update()
     {
-        // KEY 1: IDLE (Reset to normal)
         if (Input.GetKeyDown(KeyCode.Alpha1)) EquipMask(idleMask);
-        // KEY 2: ANGER
         if (Input.GetKeyDown(KeyCode.Alpha2)) EquipMask(angerMask);
-        // KEY 3: JOY
         if (Input.GetKeyDown(KeyCode.Alpha3)) EquipMask(joyMask);
-        // KEY 4: FEAR
         if (Input.GetKeyDown(KeyCode.Alpha4)) EquipMask(fearMask);
-
-        if (Input.GetKeyDown(KeyCode.I)) TakeDamage();
     }
 
     void EquipMask(MaskData mask)
     {
-        // 1. Guard Clause: Don't switch if we are already wearing it
         if (activeMask == mask) return;
 
-        // 2. Pay the cost (Only happens when YOU press a button)
         currentSanity -= 10;
-        if (currentSanity < 0) currentSanity = 0;
-
-        // 3. Update the active mask reference
         activeMask = mask;
 
-        // 4. Calculate Stats
         CalculateStats(mask);
+        UpdateVisuals(mask);
+    }
 
-        // 5. Change Sprite
-        if (mask != null && mask.maskSprite != null)
+    void UpdateVisuals(MaskData mask)
+    {
+        if (mask == null) return;
+
+        // ONLY CHANGE THE SPRITE (No Animator code here!)
+        if (_spriteRenderer != null && mask.maskSprite != null)
         {
             _spriteRenderer.sprite = mask.maskSprite;
         }
-
-        // Debug
-        Debug.Log($"Switched Mask! Sanity: {currentSanity}");
     }
 
     void CalculateStats(MaskData newMask)
@@ -99,19 +76,13 @@ public class Mask_Logic : MonoBehaviour
         currentAttack = baseAttack + attBoost;
         currentHealth = baseHealth + hpBoost;
         currentSpeed = (int)(baseSpeed + spdBoost);
-
-        // Updated Debug Log
-        Debug.Log($"Stats: HP {currentHealth} | SPD {currentSpeed} | ATK {currentAttack} | Sanity {currentSanity}");
     }
-    public void TakeDamage(int damageToPlayer)
+
+    // Allow enemies to hurt us
+    public void TakeDamage(int damage)
     {
-      currentHealth-= damage;
-        if (currentHealth < 0)
-        {
-            Debug.Log("U have died");
-            currentHealth = 0;
-        }
-        Debug.Log($"You have dealt {damage} u have {currentHealth} remaining");
-       
+        currentHealth -= damage;
+        if (currentHealth < 0) currentHealth = 0;
+        Debug.Log($"Ouch! HP: {currentHealth}");
     }
 }
