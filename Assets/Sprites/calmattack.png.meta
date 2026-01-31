@@ -236,42 +236,6 @@ TextureImporter:
   - first:
       213: 2837860692363620105
     second: calmattack_77
-  - first:
-      213: 477770511929020019
-    second: calmattack_78
-  - first:
-      213: 7781152278743716737
-    second: calmattack_79
-  - first:
-      213: -2055184360975615180
-    second: calmattack_80
-  - first:
-      213: 375160653030233271
-    second: calmattack_81
-  - first:
-      213: 1843393996936825826
-    second: calmattack_82
-  - first:
-      213: -2639109538721690755
-    second: calmattack_83
-  - first:
-      213: 3585312991809028554
-    second: calmattack_84
-  - first:
-      213: 1383980522873010020
-    second: calmattack_85
-  - first:
-      213: -5190372552654513788
-    second: calmattack_86
-  - first:
-      213: 4065440373830777060
-    second: calmattack_87
-  - first:
-      213: -7954009664505682108
-    second: calmattack_88
-  - first:
-      213: -502135020812481728
-    second: calmattack_89
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -409,12 +373,12 @@ TextureImporter:
       name: calmattack_0
       rect:
         serializedVersion: 2
-        x: 191
-        y: 48
-        width: 99
-        height: 166
+        x: 0
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -431,12 +395,12 @@ TextureImporter:
       name: calmattack_1
       rect:
         serializedVersion: 2
-        x: 671
-        y: 51
-        width: 99
-        height: 164
+        x: 240
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -453,12 +417,12 @@ TextureImporter:
       name: calmattack_2
       rect:
         serializedVersion: 2
-        x: 1151
-        y: 51
-        width: 99
-        height: 164
+        x: 480
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -475,12 +439,12 @@ TextureImporter:
       name: calmattack_3
       rect:
         serializedVersion: 2
-        x: 1498
-        y: 32
-        width: 226
-        height: 175
+        x: 720
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -497,12 +461,12 @@ TextureImporter:
       name: calmattack_4
       rect:
         serializedVersion: 2
-        x: 1978
-        y: 32
-        width: 226
-        height: 175
+        x: 960
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -519,12 +483,12 @@ TextureImporter:
       name: calmattack_5
       rect:
         serializedVersion: 2
-        x: 2458
-        y: 32
-        width: 226
-        height: 175
+        x: 1200
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -541,12 +505,12 @@ TextureImporter:
       name: calmattack_6
       rect:
         serializedVersion: 2
-        x: 2938
-        y: 32
-        width: 226
-        height: 175
+        x: 1440
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -563,12 +527,12 @@ TextureImporter:
       name: calmattack_7
       rect:
         serializedVersion: 2
-        x: 3486
-        y: 57
-        width: 169
-        height: 152
+        x: 1680
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -585,12 +549,12 @@ TextureImporter:
       name: calmattack_8
       rect:
         serializedVersion: 2
-        x: 3966
-        y: 57
-        width: 169
-        height: 152
+        x: 1920
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -607,12 +571,12 @@ TextureImporter:
       name: calmattack_9
       rect:
         serializedVersion: 2
-        x: 4490
-        y: 59
-        width: 119
-        height: 151
+        x: 2160
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -629,12 +593,12 @@ TextureImporter:
       name: calmattack_10
       rect:
         serializedVersion: 2
-        x: 4973
-        y: 63
-        width: 205
+        x: 2400
+        y: 0
+        width: 240
         height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -651,12 +615,12 @@ TextureImporter:
       name: calmattack_11
       rect:
         serializedVersion: 2
-        x: 5453
-        y: 63
-        width: 205
+        x: 2640
+        y: 0
+        width: 240
         height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -673,12 +637,12 @@ TextureImporter:
       name: calmattack_12
       rect:
         serializedVersion: 2
-        x: 5905
-        y: 51
-        width: 160
-        height: 139
+        x: 2880
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -695,12 +659,12 @@ TextureImporter:
       name: calmattack_13
       rect:
         serializedVersion: 2
-        x: 6426
-        y: 64
-        width: 105
-        height: 138
+        x: 3120
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -717,12 +681,12 @@ TextureImporter:
       name: calmattack_14
       rect:
         serializedVersion: 2
-        x: 6906
-        y: 64
-        width: 105
-        height: 138
+        x: 3360
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -739,12 +703,12 @@ TextureImporter:
       name: calmattack_15
       rect:
         serializedVersion: 2
-        x: 7390
-        y: 66
-        width: 102
-        height: 143
+        x: 3600
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -761,12 +725,12 @@ TextureImporter:
       name: calmattack_16
       rect:
         serializedVersion: 2
-        x: 7875
-        y: 67
-        width: 112
-        height: 144
+        x: 3840
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -783,12 +747,12 @@ TextureImporter:
       name: calmattack_17
       rect:
         serializedVersion: 2
-        x: 8355
-        y: 67
-        width: 112
-        height: 144
+        x: 4080
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -805,12 +769,12 @@ TextureImporter:
       name: calmattack_18
       rect:
         serializedVersion: 2
-        x: 8705
-        y: 69
-        width: 223
-        height: 124
+        x: 4320
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -827,12 +791,12 @@ TextureImporter:
       name: calmattack_19
       rect:
         serializedVersion: 2
-        x: 8926
-        y: 92
-        width: 95
-        height: 79
+        x: 4560
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -849,12 +813,12 @@ TextureImporter:
       name: calmattack_20
       rect:
         serializedVersion: 2
-        x: 9181
-        y: 58
-        width: 272
+        x: 4800
+        y: 0
+        width: 240
         height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -871,12 +835,12 @@ TextureImporter:
       name: calmattack_21
       rect:
         serializedVersion: 2
-        x: 9661
-        y: 67
-        width: 228
-        height: 126
+        x: 5040
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -893,12 +857,12 @@ TextureImporter:
       name: calmattack_22
       rect:
         serializedVersion: 2
-        x: 10141
-        y: 67
-        width: 228
-        height: 126
+        x: 5280
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -915,12 +879,12 @@ TextureImporter:
       name: calmattack_23
       rect:
         serializedVersion: 2
-        x: 10629
-        y: 62
-        width: 220
-        height: 133
+        x: 5520
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -937,12 +901,12 @@ TextureImporter:
       name: calmattack_24
       rect:
         serializedVersion: 2
-        x: 11130
-        y: 47
-        width: 199
-        height: 147
+        x: 5760
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -959,12 +923,12 @@ TextureImporter:
       name: calmattack_25
       rect:
         serializedVersion: 2
-        x: 11646
-        y: 60
-        width: 165
-        height: 156
+        x: 6000
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -981,12 +945,12 @@ TextureImporter:
       name: calmattack_26
       rect:
         serializedVersion: 2
-        x: 12170
-        y: 59
-        width: 119
-        height: 151
+        x: 6240
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1003,12 +967,12 @@ TextureImporter:
       name: calmattack_27
       rect:
         serializedVersion: 2
-        x: 12650
-        y: 59
-        width: 119
-        height: 151
+        x: 6480
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1025,12 +989,12 @@ TextureImporter:
       name: calmattack_28
       rect:
         serializedVersion: 2
-        x: 13159
-        y: 38
-        width: 194
-        height: 158
+        x: 6720
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1047,12 +1011,12 @@ TextureImporter:
       name: calmattack_29
       rect:
         serializedVersion: 2
-        x: 13639
-        y: 38
-        width: 194
-        height: 158
+        x: 6960
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1069,12 +1033,12 @@ TextureImporter:
       name: calmattack_30
       rect:
         serializedVersion: 2
-        x: 14119
-        y: 38
-        width: 194
-        height: 158
+        x: 7200
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1091,12 +1055,12 @@ TextureImporter:
       name: calmattack_31
       rect:
         serializedVersion: 2
-        x: 14596
-        y: 48
-        width: 155
-        height: 148
+        x: 7440
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1113,12 +1077,12 @@ TextureImporter:
       name: calmattack_32
       rect:
         serializedVersion: 2
-        x: 15076
-        y: 48
-        width: 155
-        height: 148
+        x: 7680
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1135,12 +1099,12 @@ TextureImporter:
       name: calmattack_33
       rect:
         serializedVersion: 2
-        x: 15556
-        y: 48
-        width: 155
-        height: 148
+        x: 7920
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1157,12 +1121,12 @@ TextureImporter:
       name: calmattack_34
       rect:
         serializedVersion: 2
-        x: 15939
-        y: 53
-        width: 190
-        height: 140
+        x: 8160
+        y: 0
+        width: 240
+        height: 135
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1175,1221 +1139,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: calmattack_35
-      rect:
-        serializedVersion: 2
-        x: 16419
-        y: 53
-        width: 190
-        height: 140
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ddf7a03fd0629d600800000000000000
-      internalID: 493467475527761885
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_36
-      rect:
-        serializedVersion: 2
-        x: 691
-        y: 49
-        width: 22
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cbe25bce9cfdf8bc0800000000000000
-      internalID: -3778555503987839300
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_37
-      rect:
-        serializedVersion: 2
-        x: 1171
-        y: 49
-        width: 22
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 030592d41db2b9150800000000000000
-      internalID: 5880341916405026864
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_38
-      rect:
-        serializedVersion: 2
-        x: 3550
-        y: 43
-        width: 27
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 365fe9cbd7107d460800000000000000
-      internalID: 7266278163332658531
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_39
-      rect:
-        serializedVersion: 2
-        x: 3601
-        y: 49
-        width: 27
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f4c33e974aa5f5d90800000000000000
-      internalID: -7106862024501281713
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_40
-      rect:
-        serializedVersion: 2
-        x: 4030
-        y: 43
-        width: 27
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3226073f4bdc87d20800000000000000
-      internalID: 3276594905974071843
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_41
-      rect:
-        serializedVersion: 2
-        x: 4081
-        y: 49
-        width: 27
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dc8103bf8ff025e00800000000000000
-      internalID: 1031904826661804237
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_42
-      rect:
-        serializedVersion: 2
-        x: 4512
-        y: 42
-        width: 27
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f679e1ad1bffae890800000000000000
-      internalID: -7427843496060479633
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_43
-      rect:
-        serializedVersion: 2
-        x: 4567
-        y: 45
-        width: 24
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 38bbc4f25fda1d630800000000000000
-      internalID: 3950129616752786307
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_44
-      rect:
-        serializedVersion: 2
-        x: 5002
-        y: 47
-        width: 28
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5b44777240f38b9e0800000000000000
-      internalID: -1605463980083034955
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_45
-      rect:
-        serializedVersion: 2
-        x: 5043
-        y: 47
-        width: 26
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 171c4df1ba68d27b0800000000000000
-      internalID: -5247389921285193359
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_46
-      rect:
-        serializedVersion: 2
-        x: 5482
-        y: 47
-        width: 28
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d221bac0684e2fc00800000000000000
-      internalID: 933059337208402477
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_47
-      rect:
-        serializedVersion: 2
-        x: 5523
-        y: 47
-        width: 26
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0a69792195e66e770800000000000000
-      internalID: 8639714263999944352
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_48
-      rect:
-        serializedVersion: 2
-        x: 5964
-        y: 49
-        width: 28
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5133e9b8cedaaa460800000000000000
-      internalID: 7253801381299893013
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_49
-      rect:
-        serializedVersion: 2
-        x: 6438
-        y: 47
-        width: 21
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9d07011aa4f0537f0800000000000000
-      internalID: -633583359371480871
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_50
-      rect:
-        serializedVersion: 2
-        x: 6487
-        y: 44
-        width: 23
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7cd3c0532db273fe0800000000000000
-      internalID: -1209449793092567609
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_51
-      rect:
-        serializedVersion: 2
-        x: 6918
-        y: 47
-        width: 21
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 032d365ee7ade4b60800000000000000
-      internalID: 7732357848790979120
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_52
-      rect:
-        serializedVersion: 2
-        x: 6967
-        y: 44
-        width: 23
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 69e6eabecf8a8b7c0800000000000000
-      internalID: -4055305660207829354
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_53
-      rect:
-        serializedVersion: 2
-        x: 7396
-        y: 45
-        width: 23
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8a886a9259900d0c0800000000000000
-      internalID: -4553128687018014552
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_54
-      rect:
-        serializedVersion: 2
-        x: 7451
-        y: 45
-        width: 25
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c8bebdc524089e4d0800000000000000
-      internalID: -3104809445581132916
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_55
-      rect:
-        serializedVersion: 2
-        x: 7873
-        y: 49
-        width: 27
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 25f8b0e215d7ffa00800000000000000
-      internalID: 792489847058829138
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_56
-      rect:
-        serializedVersion: 2
-        x: 7927
-        y: 46
-        width: 25
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 933502f767c55e8c0800000000000000
-      internalID: -3970665832448502983
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_57
-      rect:
-        serializedVersion: 2
-        x: 8353
-        y: 49
-        width: 27
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 77cec4b8e9e62b760800000000000000
-      internalID: 7472156358982036599
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_58
-      rect:
-        serializedVersion: 2
-        x: 8407
-        y: 46
-        width: 25
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b492a4107c92f3520800000000000000
-      internalID: 2683909837632973131
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_59
-      rect:
-        serializedVersion: 2
-        x: 8834
-        y: 45
-        width: 30
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c42e2759f152122c0800000000000000
-      internalID: -4458241338538532276
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_60
-      rect:
-        serializedVersion: 2
-        x: 8883
-        y: 47
-        width: 28
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b9b1586465fc1a5a0800000000000000
-      internalID: -6511695616743760997
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_61
-      rect:
-        serializedVersion: 2
-        x: 9310
-        y: 46
-        width: 32
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6e47f5cf0bb932ac0800000000000000
-      internalID: -3881087269412571930
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_62
-      rect:
-        serializedVersion: 2
-        x: 9361
-        y: 46
-        width: 28
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 20245b423c29992b0800000000000000
-      internalID: -5577265296689511934
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_63
-      rect:
-        serializedVersion: 2
-        x: 9790
-        y: 46
-        width: 32
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4a3eb23f00c4b3260800000000000000
-      internalID: 7078334806306317220
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_64
-      rect:
-        serializedVersion: 2
-        x: 9841
-        y: 46
-        width: 28
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae08c5592fb55fcc0800000000000000
-      internalID: -3677932423232061206
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_65
-      rect:
-        serializedVersion: 2
-        x: 10270
-        y: 46
-        width: 32
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a93af91686365d390800000000000000
-      internalID: -7794214280129174630
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_66
-      rect:
-        serializedVersion: 2
-        x: 10321
-        y: 46
-        width: 28
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d247089c2ea7b43f0800000000000000
-      internalID: -915502984777927635
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_67
-      rect:
-        serializedVersion: 2
-        x: 10753
-        y: 47
-        width: 26
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f6a4b4b1178edf290800000000000000
-      internalID: -7854866602577409425
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_68
-      rect:
-        serializedVersion: 2
-        x: 10806
-        y: 47
-        width: 25
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f649244c730a64390800000000000000
-      internalID: -7834398340388055953
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_69
-      rect:
-        serializedVersion: 2
-        x: 11232
-        y: 44
-        width: 28
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4113879e536549430800000000000000
-      internalID: 3788747976075653396
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_70
-      rect:
-        serializedVersion: 2
-        x: 11284
-        y: 46
-        width: 28
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2668756efffd76570800000000000000
-      internalID: 8459976715212916322
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_71
-      rect:
-        serializedVersion: 2
-        x: 11709
-        y: 45
-        width: 30
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2d85fc1de414f02f0800000000000000
-      internalID: -1004512385097049902
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_72
-      rect:
-        serializedVersion: 2
-        x: 11759
-        y: 47
-        width: 29
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5a5ec65f6abae5dc0800000000000000
-      internalID: -3648289914553047643
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_73
-      rect:
-        serializedVersion: 2
-        x: 12192
-        y: 42
-        width: 27
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 45e3ce41fa79dc200800000000000000
-      internalID: 201984336527638100
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_74
-      rect:
-        serializedVersion: 2
-        x: 12247
-        y: 45
-        width: 24
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 98014f50700d1be00800000000000000
-      internalID: 1058856115992006793
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_75
-      rect:
-        serializedVersion: 2
-        x: 12672
-        y: 42
-        width: 27
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c5fe26698c4580090800000000000000
-      internalID: -8068105511940984996
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_76
-      rect:
-        serializedVersion: 2
-        x: 12727
-        y: 45
-        width: 24
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae5c9c45693e63610800000000000000
-      internalID: 1600716952383899114
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_77
-      rect:
-        serializedVersion: 2
-        x: 13147
-        y: 44
-        width: 26
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 90fa06a934b126720800000000000000
-      internalID: 2837860692363620105
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_78
-      rect:
-        serializedVersion: 2
-        x: 13627
-        y: 44
-        width: 26
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 37e8fafcfb161a600800000000000000
-      internalID: 477770511929020019
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_79
-      rect:
-        serializedVersion: 2
-        x: 14107
-        y: 44
-        width: 26
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1839dbd65c43cfb60800000000000000
-      internalID: 7781152278743716737
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_80
-      rect:
-        serializedVersion: 2
-        x: 14598
-        y: 47
-        width: 28
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 43b3c1866b48a73e0800000000000000
-      internalID: -2055184360975615180
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_81
-      rect:
-        serializedVersion: 2
-        x: 14648
-        y: 47
-        width: 28
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7b4129150a6d43500800000000000000
-      internalID: 375160653030233271
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_82
-      rect:
-        serializedVersion: 2
-        x: 15078
-        y: 47
-        width: 28
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2ebc180d21d059910800000000000000
-      internalID: 1843393996936825826
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_83
-      rect:
-        serializedVersion: 2
-        x: 15128
-        y: 47
-        width: 28
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d7b062d6bdfff5bd0800000000000000
-      internalID: -2639109538721690755
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_84
-      rect:
-        serializedVersion: 2
-        x: 15558
-        y: 47
-        width: 28
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ac1ce559b2791c130800000000000000
-      internalID: 3585312991809028554
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_85
-      rect:
-        serializedVersion: 2
-        x: 15608
-        y: 47
-        width: 28
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 467b7e1f3f2e43310800000000000000
-      internalID: 1383980522873010020
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_86
-      rect:
-        serializedVersion: 2
-        x: 16034
-        y: 44
-        width: 30
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4891713c9a718f7b0800000000000000
-      internalID: -5190372552654513788
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_87
-      rect:
-        serializedVersion: 2
-        x: 16086
-        y: 46
-        width: 27
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4e8f6b9fa785b6830800000000000000
-      internalID: 4065440373830777060
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_88
-      rect:
-        serializedVersion: 2
-        x: 16514
-        y: 44
-        width: 30
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4476d1f2a5ead9190800000000000000
-      internalID: -7954009664505682108
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: calmattack_89
-      rect:
-        serializedVersion: 2
-        x: 16566
-        y: 46
-        width: 27
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 04b4037ebde0809f0800000000000000
-      internalID: -502135020812481728
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2419579ac153a024581ebae56f71049e
     internalID: 0
     vertices: []
     indices: 
@@ -2397,7 +1151,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":35.0,"y":1.0},"gridSpriteSize":{"x":240.0,"y":135.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       calmattack_0: 8062605461417784448
       calmattack_1: -2409380832437179944
@@ -2428,66 +1184,11 @@ TextureImporter:
       calmattack_32: 8093082153205952781
       calmattack_33: 3146567427572855197
       calmattack_34: -8169038245431885776
-      calmattack_35: 493467475527761885
-      calmattack_36: -3778555503987839300
-      calmattack_37: 5880341916405026864
-      calmattack_38: 7266278163332658531
-      calmattack_39: -7106862024501281713
       calmattack_4: 2850640178536227915
-      calmattack_40: 3276594905974071843
-      calmattack_41: 1031904826661804237
-      calmattack_42: -7427843496060479633
-      calmattack_43: 3950129616752786307
-      calmattack_44: -1605463980083034955
-      calmattack_45: -5247389921285193359
-      calmattack_46: 933059337208402477
-      calmattack_47: 8639714263999944352
-      calmattack_48: 7253801381299893013
-      calmattack_49: -633583359371480871
       calmattack_5: -7170739009849194123
-      calmattack_50: -1209449793092567609
-      calmattack_51: 7732357848790979120
-      calmattack_52: -4055305660207829354
-      calmattack_53: -4553128687018014552
-      calmattack_54: -3104809445581132916
-      calmattack_55: 792489847058829138
-      calmattack_56: -3970665832448502983
-      calmattack_57: 7472156358982036599
-      calmattack_58: 2683909837632973131
-      calmattack_59: -4458241338538532276
       calmattack_6: -999706022427907965
-      calmattack_60: -6511695616743760997
-      calmattack_61: -3881087269412571930
-      calmattack_62: -5577265296689511934
-      calmattack_63: 7078334806306317220
-      calmattack_64: -3677932423232061206
-      calmattack_65: -7794214280129174630
-      calmattack_66: -915502984777927635
-      calmattack_67: -7854866602577409425
-      calmattack_68: -7834398340388055953
-      calmattack_69: 3788747976075653396
       calmattack_7: 8818252353891121522
-      calmattack_70: 8459976715212916322
-      calmattack_71: -1004512385097049902
-      calmattack_72: -3648289914553047643
-      calmattack_73: 201984336527638100
-      calmattack_74: 1058856115992006793
-      calmattack_75: -8068105511940984996
-      calmattack_76: 1600716952383899114
-      calmattack_77: 2837860692363620105
-      calmattack_78: 477770511929020019
-      calmattack_79: 7781152278743716737
       calmattack_8: 2176912948622733976
-      calmattack_80: -2055184360975615180
-      calmattack_81: 375160653030233271
-      calmattack_82: 1843393996936825826
-      calmattack_83: -2639109538721690755
-      calmattack_84: 3585312991809028554
-      calmattack_85: 1383980522873010020
-      calmattack_86: -5190372552654513788
-      calmattack_87: 4065440373830777060
-      calmattack_88: -7954009664505682108
-      calmattack_89: -502135020812481728
       calmattack_9: -8618079708870098599
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
