@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 8787a01abe8aca74b922ec373482cd72
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5590362713925067097
+    second: fg_story_prologue_0
+  - first:
+      213: 6774936382536888338
+    second: fg_story_prologue_1
+  - first:
+      213: -3765650694490627005
+    second: fg_story_prologue_2
+  - first:
+      213: -3995433314436804456
+    second: fg_story_prologue_3
+  - first:
+      213: 1889153160791895637
+    second: fg_story_prologue_4
+  - first:
+      213: 2342264772817361097
+    second: fg_story_prologue_5
+  - first:
+      213: 7632848213854986354
+    second: fg_story_prologue_6
+  - first:
+      213: 806608180654784739
+    second: fg_story_prologue_7
+  - first:
+      213: -488961942271160474
+    second: fg_story_prologue_8
+  - first:
+      213: 2961586741128467902
+    second: fg_story_prologue_9
+  - first:
+      213: -2252501611385603398
+    second: fg_story_prologue_10
+  - first:
+      213: 2190166043057440066
+    second: fg_story_prologue_11
+  - first:
+      213: 9122991682147518274
+    second: fg_story_prologue_12
+  - first:
+      213: -1847875032219238650
+    second: fg_story_prologue_13
+  - first:
+      213: 8299583763465920072
+    second: fg_story_prologue_14
+  - first:
+      213: 3595336031973843871
+    second: fg_story_prologue_15
+  - first:
+      213: 1486794320067208236
+    second: fg_story_prologue_16
+  - first:
+      213: 7430858094211409963
+    second: fg_story_prologue_17
+  - first:
+      213: 2517998382664340526
+    second: fg_story_prologue_18
+  - first:
+      213: 8354609002763367551
+    second: fg_story_prologue_19
+  - first:
+      213: -7716687976536152210
+    second: fg_story_prologue_20
+  - first:
+      213: 7376855581595226800
+    second: fg_story_prologue_21
+  - first:
+      213: -7950178331273859793
+    second: fg_story_prologue_22
+  - first:
+      213: 6720395847098646953
+    second: fg_story_prologue_23
+  - first:
+      213: 7030903611972758656
+    second: fg_story_prologue_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fg_story_prologue_0
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 4645
+        width: 221
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae58ee0bba0b62b0800000000000000
+      internalID: -5590362713925067097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_1
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 4933
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2103bf8aeb8650e50800000000000000
+      internalID: 6774936382536888338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_2
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 4645
+        width: 221
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344eea605a8bdbbc0800000000000000
+      internalID: -3765650694490627005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_3
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 4933
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8909b39b19e5d88c0800000000000000
+      internalID: -3995433314436804456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_4
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 586
+        width: 1534
+        height: 4121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55eae436ace973a10800000000000000
+      internalID: 1889153160791895637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_5
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 2562
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c890b9a665618020800000000000000
+      internalID: 2342264772817361097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_6
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 2577
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2702d4b82035de960800000000000000
+      internalID: 7632848213854986354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_7
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 2546
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e04ad0edd5a13b00800000000000000
+      internalID: 806608180654784739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_8
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 2520
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f0e3244bbd639f0800000000000000
+      internalID: -488961942271160474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_9
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 2504
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5187c237ba91920800000000000000
+      internalID: 2961586741128467902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_10
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 2526
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ababd5df7b18db0e0800000000000000
+      internalID: -2252501611385603398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_11
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 2516
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245cf838968056e10800000000000000
+      internalID: 2190166043057440066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_12
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 2507
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2470f3769906b9e70800000000000000
+      internalID: 9122991682147518274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_13
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 2498
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f324bd2770b56e0800000000000000
+      internalID: -1847875032219238650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_14
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2494
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e5cf4b57b0e2370800000000000000
+      internalID: 8299583763465920072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_15
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 2486
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93a6f9721335e130800000000000000
+      internalID: 3595336031973843871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_16
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 2466
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24aca58e8722a410800000000000000
+      internalID: 1486794320067208236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_17
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 2443
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28aec9f016bf1760800000000000000
+      internalID: 7430858094211409963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_18
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 2426
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2457b7203ab1f220800000000000000
+      internalID: 2517998382664340526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_19
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 1668
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74bdf69f9881f370800000000000000
+      internalID: 8354609002763367551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_20
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 392
+        width: 221
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67e80c8b21d8e490800000000000000
+      internalID: -7716687976536152210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_21
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 610
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b25754311bdf5660800000000000000
+      internalID: 7376855581595226800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_22
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 392
+        width: 221
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2de967fdea4ba190800000000000000
+      internalID: -7950178331273859793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_23
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 381
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a14350ba64a34d50800000000000000
+      internalID: 6720395847098646953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fg_story_prologue_24
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 381
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ca5a17599c29160800000000000000
+      internalID: 7030903611972758656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fg_story_prologue_0: -5590362713925067097
+      fg_story_prologue_1: 6774936382536888338
+      fg_story_prologue_10: -2252501611385603398
+      fg_story_prologue_11: 2190166043057440066
+      fg_story_prologue_12: 9122991682147518274
+      fg_story_prologue_13: -1847875032219238650
+      fg_story_prologue_14: 8299583763465920072
+      fg_story_prologue_15: 3595336031973843871
+      fg_story_prologue_16: 1486794320067208236
+      fg_story_prologue_17: 7430858094211409963
+      fg_story_prologue_18: 2517998382664340526
+      fg_story_prologue_19: 8354609002763367551
+      fg_story_prologue_2: -3765650694490627005
+      fg_story_prologue_20: -7716687976536152210
+      fg_story_prologue_21: 7376855581595226800
+      fg_story_prologue_22: -7950178331273859793
+      fg_story_prologue_23: 6720395847098646953
+      fg_story_prologue_24: 7030903611972758656
+      fg_story_prologue_3: -3995433314436804456
+      fg_story_prologue_4: 1889153160791895637
+      fg_story_prologue_5: 2342264772817361097
+      fg_story_prologue_6: 7632848213854986354
+      fg_story_prologue_7: 806608180654784739
+      fg_story_prologue_8: -488961942271160474
+      fg_story_prologue_9: 2961586741128467902
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

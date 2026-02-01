@@ -141,4 +141,9 @@ public class PlayerMovement : MonoBehaviour
             Gizmos.DrawWireSphere(attackPoint.position, attackRange);
         }
     }
+    public bool IsAttacking()
+    {
+        // Returns TRUE if we are still inside the cooldown window
+        return Time.time < lastAttackTime + attackCooldown;
+    }
 }

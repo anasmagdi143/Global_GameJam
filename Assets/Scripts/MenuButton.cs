@@ -78,7 +78,7 @@ public class MenuButton : MonoBehaviour
         {
             if (hit.collider.name == "play_gamejam")
             {
-                SceneManager.LoadScene("Forest");
+                SceneManager.LoadScene("Story_Prologue");
             }
             else if (hit.collider.name == "exit_gamejam")
             {

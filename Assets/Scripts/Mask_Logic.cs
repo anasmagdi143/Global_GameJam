@@ -30,6 +30,9 @@ public class Mask_Logic : MonoBehaviour
 
     private MaskData activeMask;
 
+    // --- NEW REFERENCE ---
+    private PlayerMovement movementScript;
+
     void Start()
     {
         if (visualRenderer == null)
@@ -42,6 +45,9 @@ public class Mask_Logic : MonoBehaviour
         {
             initialLocalPosition = visualRenderer.transform.localPosition;
         }
+
+        // --- NEW: FIND THE MOVEMENT SCRIPT ---
+        movementScript = GetComponent<PlayerMovement>();
 
         currentSanity = baseSanity;
         EquipMask(idleMask);
@@ -110,8 +116,18 @@ public class Mask_Logic : MonoBehaviour
         currentSpeed = (int)(baseSpeed + spdBoost);
     }
 
+    // --- UPDATED TAKE DAMAGE FUNCTION ---
     public void TakeDamage(int damage)
     {
+        // 1. INVINCIBILITY CHECK
+        // If we found the movement script AND the player is currently attacking...
+        if (movementScript != null && movementScript.IsAttacking())
+        {
+            Debug.Log("🛡️ BLOCKED! Player is invincible while attacking.");
+            return; // EXIT FUNCTION IMMEDIATELY (Ignore Damage)
+        }
+
+        // 2. Apply Damage Normaly
         currentHealth -= damage;
         Debug.Log($"Player HP: {currentHealth}");
 
