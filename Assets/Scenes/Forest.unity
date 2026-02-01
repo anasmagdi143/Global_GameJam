@@ -45179,7 +45179,7 @@ MonoBehaviour:
     m_Bits: 256
   defaultDamage: 10
   knockbackForce: 10
-  footstepAudioSource: {fileID: 1046426229}
+  footstepAudioSource: {fileID: 0}
   attackAudioSource: {fileID: 436202032}
   attackCooldown: 0.4
 --- !u!50 &1552509054
