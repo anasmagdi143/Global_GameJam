@@ -1249,8 +1249,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &58381909
 SpriteRenderer:
   serializedVersion: 2
@@ -2959,8 +2959,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &140665618
 SpriteRenderer:
   serializedVersion: 2
@@ -5897,8 +5897,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &264129009
 SpriteRenderer:
   serializedVersion: 2
@@ -7199,8 +7199,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &296106574
 SpriteRenderer:
   serializedVersion: 2
@@ -7907,8 +7907,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &321066505
 SpriteRenderer:
   serializedVersion: 2
@@ -9339,8 +9339,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &379649363
 SpriteRenderer:
   serializedVersion: 2
@@ -10564,6 +10564,135 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &436202030
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 436202031}
+  - component: {fileID: 436202032}
+  m_Layer: 0
+  m_Name: swordslash
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &436202031
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 436202030}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1078347292}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &436202032
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 436202030}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 11b48bdba64f21c43a39948210c00e03, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &436340009
 GameObject:
   m_ObjectHideFlags: 0
@@ -13234,7 +13363,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.21, y: -0.0074774027}
+  m_Offset: {x: 0.21000004, y: -0.10761285}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -13244,8 +13373,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0
 --- !u!212 &565987883
 SpriteRenderer:
   serializedVersion: 2
@@ -13556,8 +13685,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &570352019
 SpriteRenderer:
   serializedVersion: 2
@@ -14311,8 +14440,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &576579937
 SpriteRenderer:
   serializedVersion: 2
@@ -16569,8 +16698,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &656899338
 SpriteRenderer:
   serializedVersion: 2
@@ -19864,8 +19993,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &762741774
 SpriteRenderer:
   serializedVersion: 2
@@ -20070,8 +20199,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &767741590
 SpriteRenderer:
   serializedVersion: 2
@@ -23499,8 +23628,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &868550302
 SpriteRenderer:
   serializedVersion: 2
@@ -25477,8 +25606,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &922532894
 SpriteRenderer:
   serializedVersion: 2
@@ -25821,8 +25950,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &924660507
 SpriteRenderer:
   serializedVersion: 2
@@ -30003,6 +30132,135 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1046426227
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1046426228}
+  - component: {fileID: 1046426229}
+  m_Layer: 0
+  m_Name: footsteps
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1046426228
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1046426227}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1078347292}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &1046426229
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1046426227}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: ab8769b3dc8018e449bfa856387eeff0, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1051089588
 GameObject:
   m_ObjectHideFlags: 0
@@ -30217,8 +30475,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1051162322
 SpriteRenderer:
   serializedVersion: 2
@@ -30846,6 +31104,40 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1078347291
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1078347292}
+  m_Layer: 0
+  m_Name: Audio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1078347292
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1078347291}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.90372, y: -0.52564, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1398844225}
+  - {fileID: 1046426228}
+  - {fileID: 436202031}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1082748024
 GameObject:
   m_ObjectHideFlags: 0
@@ -32054,8 +32346,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1128100257
 SpriteRenderer:
   serializedVersion: 2
@@ -32671,8 +32963,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1142455490
 SpriteRenderer:
   serializedVersion: 2
@@ -37792,8 +38084,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1319158230
 SpriteRenderer:
   serializedVersion: 2
@@ -38591,8 +38883,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1361599828
 SpriteRenderer:
   serializedVersion: 2
@@ -39474,7 +39766,7 @@ GameObject:
   - component: {fileID: 1398844225}
   - component: {fileID: 1398844224}
   m_Layer: 0
-  m_Name: Audio Source
+  m_Name: BG
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -39585,12 +39877,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1398844223}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.34974, y: -1.07702, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -1.44602, y: -0.55138004, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1078347292}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1399066762
 GameObject:
@@ -41258,8 +41550,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1456619201
 SpriteRenderer:
   serializedVersion: 2
@@ -42650,8 +42942,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1482430722
 SpriteRenderer:
   serializedVersion: 2
@@ -44887,6 +45179,8 @@ MonoBehaviour:
     m_Bits: 256
   defaultDamage: 10
   knockbackForce: 10
+  footstepAudioSource: {fileID: 1046426229}
+  attackAudioSource: {fileID: 436202032}
   attackCooldown: 0.4
 --- !u!50 &1552509054
 Rigidbody2D:
@@ -44949,7 +45243,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.6510482, y: -0.0074774027}
+  m_Offset: {x: -0.6510482, y: -0.18177244}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -44959,8 +45253,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.4678864, y: 2.14975}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 1.4678864, y: 1.4581912}
+  m_EdgeRadius: 0.05
 --- !u!212 &1552509056
 SpriteRenderer:
   serializedVersion: 2
@@ -45907,8 +46201,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1581646115
 SpriteRenderer:
   serializedVersion: 2
@@ -49301,8 +49595,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1691504029
 SpriteRenderer:
   serializedVersion: 2
@@ -52074,8 +52368,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1788244030
 SpriteRenderer:
   serializedVersion: 2
@@ -55543,8 +55837,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1912361302
 SpriteRenderer:
   serializedVersion: 2
@@ -56564,8 +56858,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.66, y: 7.97}
-  m_EdgeRadius: 0.19
+  m_Size: {x: 7.81, y: 7.51}
+  m_EdgeRadius: 0.05
 --- !u!212 &1946973357
 SpriteRenderer:
   serializedVersion: 2
@@ -60543,6 +60837,6 @@ SceneRoots:
   - {fileID: 1310064298}
   - {fileID: 927932389}
   - {fileID: 1551737338}
-  - {fileID: 1398844225}
   - {fileID: 904492676}
   - {fileID: 1680695407}
+  - {fileID: 1078347292}

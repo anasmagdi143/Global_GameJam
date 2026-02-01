@@ -24,10 +24,15 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private int defaultDamage = 10;
     [SerializeField] private float knockbackForce = 10f;
 
-    // --- NEW: COOLDOWN VARIABLES ---
-    [SerializeField] private float attackCooldown = 0.4f; // Time between attacks
-    private float lastAttackTime = -1f; // When did we last attack?
-    // -------------------------------
+    // --- NEW: AUDIO SETTINGS ---
+    [Header("Audio Settings")]
+    [SerializeField] private AudioSource footstepAudioSource; // Drag "footsteps" object here
+    [SerializeField] private AudioSource attackAudioSource;   // Drag "swordslash" object here
+    // ---------------------------
+
+    // --- COOLDOWN VARIABLES ---
+    [SerializeField] private float attackCooldown = 0.4f;
+    private float lastAttackTime = -1f;
 
     private Vector3 originalScale;
 
@@ -57,6 +62,25 @@ public class PlayerMovement : MonoBehaviour
         else if (horizontalInput < -0.01f)
             transform.localScale = new Vector3(-Mathf.Abs(originalScale.x), originalScale.y, originalScale.z);
 
+        // --- AUDIO LOGIC: FOOTSTEPS ---
+        // Play sound IF: We are moving horizontally AND we are on the ground
+        if (horizontalInput != 0 && isGrounded())
+        {
+            if (footstepAudioSource != null && !footstepAudioSource.isPlaying)
+            {
+                footstepAudioSource.Play();
+            }
+        }
+        else
+        {
+            // Stop sound if we stop moving or jump
+            if (footstepAudioSource != null && footstepAudioSource.isPlaying)
+            {
+                footstepAudioSource.Stop();
+            }
+        }
+        // ------------------------------
+
         // 3. JUMP INPUT
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded())
             Jump();
@@ -75,8 +99,7 @@ public class PlayerMovement : MonoBehaviour
             body.gravityScale = defaultGravity;
         }
 
-        // --- 5. ATTACK (UPDATED WITH COOLDOWN) ---
-        // Only attack if enough time has passed since the last one
+        // 5. ATTACK
         if (Input.GetMouseButtonDown(0) && Time.time >= lastAttackTime + attackCooldown)
         {
             Attack();
@@ -87,14 +110,20 @@ public class PlayerMovement : MonoBehaviour
         {
             anim.SetBool("run", horizontalInput != 0);
             anim.SetBool("grounded", isGrounded());
-            // REMOVED THE yVelocity LINE TO PREVENT WARNINGS
         }
     }
 
     private void Attack()
     {
-        // 1. Reset the timer
+        // 1. Reset timer
         lastAttackTime = Time.time;
+
+        // --- AUDIO LOGIC: ATTACK ---
+        if (attackAudioSource != null)
+        {
+            attackAudioSource.Play(); // PlayOneShot is also good, but Play() works for single clips
+        }
+        // ---------------------------
 
         // 2. Play Animation
         if (anim != null) anim.SetTrigger("attack");
@@ -141,9 +170,9 @@ public class PlayerMovement : MonoBehaviour
             Gizmos.DrawWireSphere(attackPoint.position, attackRange);
         }
     }
+
     public bool IsAttacking()
     {
-        // Returns TRUE if we are still inside the cooldown window
         return Time.time < lastAttackTime + attackCooldown;
     }
 }
